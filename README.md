@@ -41,7 +41,7 @@ I build cross-platform apps with Flutter, clean architecture, reliable backend i
 | Timeline | Position | Company |
 |----------|----------|---------|
 | **2026 – Present** | Mobile App Developer | JSK Logics Pvt Ltd |
-| **2025 – 2026** | Flutter Developer | XovaCraft |
+| **2025 – 2026** | Flutter Developer | XovaCraft Pvt Ltd |
 | **2026 – 2026** | Flutter Developer | EncoderBytes Pvt Ltd |
 
 <details>
@@ -55,21 +55,19 @@ I build cross-platform apps with Flutter, clean architecture, reliable backend i
 • Integrated Firebase, firestore and secure authentication.
 • Collaborated with designers, backend developers and QA teams.
 
-**EncoderBytes Pvt Ltd | Flutter Developer**
+**EncoderBytes Pvt Ltd | Mobile App Developer**
 
 • I Developed cross-platform mobile applications using Flutter and Dart.
-
 • Contributed to the MLFX Laundry Management Application, working on both the Flutter frontend and Supabase backend.
-
 • Worked with Supabase Auth, PostgreSQL, RLS, and Realtime for secure and real-time application features.
-
 • Built responsive and user-friendly interfaces for different screen sizes.
-
 • Implemented state management (provider) to keep the application organized and maintainable.
-
 • Integrated Google Maps for location-based features and improved the overall user experience.
-
 • Performed testing, debugging, and performance improvements to ensure a smooth and reliable application.
+
+**XovaCraft Pvt Ltd | Mobile App Developer**
+
+I developed and maintain mobile applications using Flutter & Dart ensuring responsive and efficient user experiences on Android and iOS. Integrated Firebase services,including Authentication, Real time Database and Analytics to enhance app functionality. I implemented state management solution for effective data handling and optimized app performance (Provider). I also utilized API-integration for dynamic data exchange and real-time update within applications. Collaborated with cross-functional teams to gather requirements, meet project timelines, and deliver client-focused solutions.
 
 </details>
 
