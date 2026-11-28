@@ -15,7 +15,7 @@ Building clean, scalable mobile experiences for Android and iOS.
 
 <br/>
 
-**X+ Years of Experience &nbsp;•&nbsp; X+ Mobile Apps &nbsp;•&nbsp; Android & iOS**
+**1.5 Years of Experience &nbsp;•&nbsp; 10 Mobile Apps &nbsp;•&nbsp; Android & iOS**
 
 <img src="https://komarev.com/ghpvc/?username=wahab-noor&label=Profile%20views&color=0e75b6&style=flat-square"/>
 
