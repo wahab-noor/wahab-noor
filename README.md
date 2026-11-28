@@ -29,10 +29,10 @@ I'm **Abdul Wahab Noor**, a mobile application developer based in Rawalpindi, Pa
 
 I build cross-platform apps with Flutter, clean architecture, reliable backend integrations and smooth user interfaces. I enjoy solving real problems, integrating AI into products, and taking apps from idea to release.
 
-- 🔭 Currently working on **Spare Parts Pro**
-- 🌱 Currently learning **Web Development (Next.js)**
-- 💬 Ask me about **Flutter & AI**
-- 📫 Reach me at **typistwahab1@gmail.com**
+- Currently working on **Spare Parts Pro**
+- Currently learning **Web Development (Next.js)**
+- Ask me about **Flutter & AI**
+- Reach me at **typistwahab1@gmail.com**
 
 ---
 
@@ -40,8 +40,9 @@ I build cross-platform apps with Flutter, clean architecture, reliable backend i
 
 | Timeline | Position | Company |
 |----------|----------|---------|
-| **2025 – Present** | Mobile App Developer | JSK Logics |
-| 20XX – 20XX | Flutter Developer | Company Name |
+| **2026 – Present** | Mobile App Developer | JSK Logics Pvt Ltd |
+| **2025 – 2026** | Flutter Developer | XovaCraft |
+| **2026 – 2026** | Flutter Developer | EncoderBytes Pvt Ltd |
 
 <details>
 <summary><b>More about my experience</b></summary>
@@ -50,14 +51,25 @@ I build cross-platform apps with Flutter, clean architecture, reliable backend i
 
 **JSK Logics | Mobile App Developer**
 
-- Developed production Flutter applications.
-- Integrated Firebase, REST APIs and secure authentication.
-- Collaborated with designers, backend developers and QA teams.
-- (Add your own real points here)
+• Developed production NexJs web applications.
+• Integrated Firebase, firestore and secure authentication.
+• Collaborated with designers, backend developers and QA teams.
 
-**Previous Company | Flutter Developer**
+**EncoderBytes Pvt Ltd | Flutter Developer**
 
-- (Add your own real points here)
+• I Developed cross-platform mobile applications using Flutter and Dart.
+
+• Contributed to the MLFX Laundry Management Application, working on both the Flutter frontend and Supabase backend.
+
+• Worked with Supabase Auth, PostgreSQL, RLS, and Realtime for secure and real-time application features.
+
+• Built responsive and user-friendly interfaces for different screen sizes.
+
+• Implemented state management (provider) to keep the application organized and maintainable.
+
+• Integrated Google Maps for location-based features and improved the overall user experience.
+
+• Performed testing, debugging, and performance improvements to ensure a smooth and reliable application.
 
 </details>
 
@@ -84,10 +96,10 @@ I build cross-platform apps with Flutter, clean architecture, reliable backend i
 <br/>
 
 **Architecture & Engineering**<br/>
-`Clean Architecture` `MVVM` `Riverpod` `GetX` `BLoC` `Provider`
+`Clean Architecture` `MVVM` `Riverpod` `Provider`
 
 **AI & Integrations**<br/>
-`OpenAI API` `Gemini API` `Google Maps` `REST APIs` `Firebase Cloud Functions`
+`OpenAI API` `Gemini API` `Google Maps` `REST APIs` `Firebase Cloud Functions` `Supabase Cloud Functions`
 
 **Release & Delivery**<br/>
 `Git/GitHub` `Google Play Console` `App Store Connect`
@@ -183,7 +195,7 @@ End-to-end ownership from requirements to production release.
 
 ## Education
 
-**Your Degree** — Your University *(20XX – 20XX)*
+**Software Engineering** — Kohat University of Science & Technology *(2022 – 2026)*
 
 ---
 
