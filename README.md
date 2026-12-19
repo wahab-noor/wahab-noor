@@ -4,10 +4,10 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/abdul-wahab-noor-5b0567313/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0b1220?style=flat-square&logo=linkedin&logoColor=2dd4bf&labelColor=0b1220"/></a>
-<a href="https://my-portfolio-git-main-wahab-noor1.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-0b1220?style=flat-square&logo=flutter&logoColor=2dd4bf&labelColor=0b1220"/></a>
-<a href="mailto:typistwahab1@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-0b1220?style=flat-square&logo=gmail&logoColor=f5c26b&labelColor=0b1220"/></a>
-<a href="https://github.com/wahab-noor"><img src="https://img.shields.io/badge/GITHUB-WAHAB--NOOR-0b1220?style=flat-square&logo=github&logoColor=2dd4bf&labelColor=0b1220"/></a>
+<a href="https://www.linkedin.com/in/abdul-wahab-noor-5b0567313/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0f0a1e?style=flat-square&logo=linkedin&logoColor=a78bfa&labelColor=0f0a1e"/></a>
+<a href="https://my-portfolio-git-main-wahab-noor1.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-0f0a1e?style=flat-square&logo=flutter&logoColor=a78bfa&labelColor=0f0a1e"/></a>
+<a href="mailto:typistwahab1@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-0f0a1e?style=flat-square&logo=gmail&logoColor=f472b6&labelColor=0f0a1e"/></a>
+<a href="https://github.com/wahab-noor"><img src="https://img.shields.io/badge/GITHUB-WAHAB--NOOR-0f0a1e?style=flat-square&logo=github&logoColor=a78bfa&labelColor=0f0a1e"/></a>
 
 <br/><br/>
 
