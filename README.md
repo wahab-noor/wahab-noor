@@ -25,21 +25,21 @@ I build cross-platform apps for Android and iOS with **Flutter and Dart**, using
 
 I'm also expanding into web development with **Next.js and React**.
 
-> Open to Flutter and mobile roles: remote, hybrid or on-site.
+> Open to Flutter and Web roles: remote, hybrid or on-site.
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
 ## Experience
 
-<div align="center"><img src="assets/timeline-v2.svg" alt="Experience timeline" width="100%"/></div>
+<div align="center"><img src="assets/timeline-v3.svg" alt="Experience timeline" width="100%"/></div>
 
 <details>
-<summary><b>JSK Logics</b> · Mobile App Developer · <i>[Month Year] – Present</i></summary>
+<summary><b>JSK Logics</b> · Mobile App Developer · <i>Oct 2026 – Present</i></summary>
 
 <br/>
 
-- Developing and maintaining Flutter applications for Android and iOS, including **Spare Parts Pro**.
-- [Add real achievements here: features, integrations, releases]
+- Developing and maintaining Flutter applications for Android and iOS.
+- Developing and maintaining web applications for clients, including **Spare Parts Pro**.
 - [Add real achievements here]
 
 </details>
