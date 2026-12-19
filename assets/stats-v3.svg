@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="Quick facts">
+<style>
+  text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+  .c{opacity:0;animation:in .8s ease forwards}
+  .c1{animation-delay:.1s}.c2{animation-delay:.3s}.c3{animation-delay:.5s}.c4{animation-delay:.7s}
+  @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+  .ln{stroke-dasharray:195;stroke-dashoffset:195;animation:dr 1.2s 1s ease forwards}
+  @keyframes dr{to{stroke-dashoffset:0}}
+  .pu{animation:pu 2s ease-in-out infinite}
+  @keyframes pu{0%,100%{opacity:1}50%{opacity:.2}}
+</style>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="216" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<linearGradient id="cb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#150f2e"/><stop offset="1" stop-color="#0d0919"/></linearGradient></defs>
+<g transform="translate(0,0)"><g class="c c1"><rect x="1" y="1" width="238" height="138" rx="14" fill="url(#cb)" stroke="#3b2a5e"/>
+ <circle class="pu" cx="216" cy="24" r="3" fill="#a78bfa"/>
+ <text x="24" y="66" font-size="44" font-weight="800"><tspan fill="#ffffff">1.5</tspan><tspan fill="#a78bfa">+</tspan></text>
+ <text x="24" y="92" font-size="13.5" font-weight="700" fill="#f1f5f9">Years of experience</text>
+ <text x="24" y="109" font-size="11" fill="#94a3b8">Flutter · Dart · Android · iOS</text>
+ <path class="ln" d="M24 124H216" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round"/></g></g>
+<g transform="translate(255,0)"><g class="c c2"><rect x="1" y="1" width="238" height="138" rx="14" fill="url(#cb)" stroke="#3b2a5e"/>
+ <circle class="pu" cx="216" cy="24" r="3" fill="#f472b6"/>
+ <text x="24" y="66" font-size="44" font-weight="800"><tspan fill="#ffffff">8</tspan><tspan fill="#f472b6">+</tspan></text>
+ <text x="24" y="92" font-size="13.5" font-weight="700" fill="#f1f5f9">Apps delivered</text>
+ <text x="24" y="109" font-size="11" fill="#94a3b8">Cross-platform · Android · iOS</text>
+ <path class="ln" d="M24 124H216" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round"/></g></g>
+<g transform="translate(510,0)"><g class="c c3"><rect x="1" y="1" width="238" height="138" rx="14" fill="url(#cb)" stroke="#3b2a5e"/>
+ <circle class="pu" cx="216" cy="24" r="3" fill="#a78bfa"/>
+ <text x="24" y="66" font-size="44" font-weight="800"><tspan fill="#ffffff">2</tspan><tspan fill="#a78bfa">+</tspan></text>
+ <text x="24" y="92" font-size="13.5" font-weight="700" fill="#f1f5f9">Web apps delivered</text>
+ <text x="24" y="109" font-size="11" fill="#94a3b8">Client projects · Web</text>
+ <path class="ln" d="M24 124H216" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round"/></g></g>
+<g transform="translate(765,0)"><g class="c c4"><rect x="1" y="1" width="238" height="138" rx="14" fill="url(#cb)" stroke="#3b2a5e"/>
+ <circle class="pu" cx="216" cy="24" r="3" fill="#f472b6"/>
+ <text x="24" y="66" font-size="44" font-weight="800"><tspan fill="#ffffff">2</tspan><tspan fill="#f472b6"></tspan></text>
+ <text x="24" y="92" font-size="13.5" font-weight="700" fill="#f1f5f9">Platforms supported</text>
+ <text x="24" y="109" font-size="11" fill="#94a3b8">Android · iOS</text>
+ <path class="ln" d="M24 124H216" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round"/></g></g>
+</svg>
