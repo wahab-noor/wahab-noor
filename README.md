@@ -38,7 +38,7 @@ I'm also expanding into web development with **Next.js and React**.
 
 <br/>
 
-- Developing and maintaining Flutter applications for Android and iOS, including **Spare Parts Pro**.
+- Developing and maintaining Flutter applications for Android and IOS.
 - Developing and maintaining Web applications for Clients, including **Spare Parts Pro**
 - [Add real achievements here]
 
