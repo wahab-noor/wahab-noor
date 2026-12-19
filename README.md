@@ -53,7 +53,7 @@ I'm also expanding into web development with **Next.js and React**.
 
 </details>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="assets/divider-v3.svg" width="100%" alt=""/></div>
 
 ## Technology Stack
 
