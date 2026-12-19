@@ -150,4 +150,41 @@ Ownership from requirements to a working release.
 
 ## Education
 
-**[Degree]**: [University], *[Year] – [Year]*
+| Degree | Institute | Year |
+|--------|-----------|------|
+| **[Degree]** | [University, City] | [Year] – [Year] |
+
+## Certifications
+
+| Certification | Issuer | Year |
+|---------------|--------|------|
+| [Certification name] | [Coursera / Udemy / Google] | [Year] |
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=wahab-noor&theme=dark&background=0F0A1E&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=E2E8F0&dates=94A3B8&stroke=3B2A5E&border=3B2A5E" alt="GitHub streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=wahab-noor&bg_color=0f0a1e&color=a78bfa&line=f472b6&point=ffffff&area=true&area_color=a78bfa&hide_border=true" alt="Contribution graph" width="100%"/>
+
+<br/><br/>
+
+<img src="assets/footer.svg" alt="Let's build something people love to use" width="100%"/>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/abdul-wahab-noor-5b0567313/">LinkedIn</a> ·
+<a href="https://my-portfolio-git-main-wahab-noor1.vercel.app">Portfolio</a> ·
+<a href="mailto:typistwahab1@gmail.com">Email</a> ·
+<a href="https://github.com/wahab-noor">GitHub</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=wahab-noor&label=PROFILE%20VIEWS&color=0f0a1e&style=flat-square" alt="Profile views"/>
+
+</div>
