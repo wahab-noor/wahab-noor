@@ -31,10 +31,10 @@ I'm also expanding into web development with **Next.js and React**.
 
 ## Experience
 
-<div align="center"><img src="assets/timeline.svg" alt="Experience timeline" width="100%"/></div>
+<div align="center"><img src="assets/timeline.svg" alt="Oct 2026 - Present" width="100%"/></div>
 
 <details>
-<summary><b>JSK Logics</b> · App and Web Developer · <i>Oct 2026 – Present</i></summary>
+<summary><b>JSK Logics</b> · App and Web Developer · <i>[Oct 2026] – Present</i></summary>
 
 <br/>
 
