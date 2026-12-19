@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Abdul Wahab Noor - Mobile App Developer" width="100%"/>
+<img src="assets/banner-v2.svg" alt="Abdul Wahab Noor - Mobile App Developer" width="100%"/>
 
 <br/>
 
@@ -11,7 +11,7 @@
 
 <br/><br/>
 
-<img src="assets/stats.svg" alt="Quick facts" width="100%"/>
+<img src="assets/stats-v2.svg" alt="Quick facts" width="100%"/>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -25,21 +25,21 @@ I build cross-platform apps for Android and iOS with **Flutter and Dart**, using
 
 I'm also expanding into web development with **Next.js and React**.
 
-> Open to Flutter and Web roles: remote, hybrid or on-site.
+> Open to Flutter and mobile roles: remote, hybrid or on-site.
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
 ## Experience
 
-<div align="center"><img src="assets/timeline.svg" alt="Experience timeline" width="100%"/></div>
+<div align="center"><img src="assets/timeline-v2.svg" alt="Experience timeline" width="100%"/></div>
 
 <details>
-<summary><b>JSK Logics</b> · Mobile App & Developer · <i>Oct 2026 – Present</i></summary>
+<summary><b>JSK Logics</b> · Mobile App Developer · <i>[Month Year] – Present</i></summary>
 
 <br/>
 
-- Developing and maintaining Flutter applications for Android and IOS.
-- Developing and maintaining Web applications for Clients, including **Spare Parts Pro**
+- Developing and maintaining Flutter applications for Android and iOS, including **Spare Parts Pro**.
+- [Add real achievements here: features, integrations, releases]
 - [Add real achievements here]
 
 </details>
