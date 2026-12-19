@@ -31,7 +31,7 @@ I'm also expanding into web development with **Next.js and React**.
 
 ## Experience
 
-<div align="center"><img src="assets/timeline-v3.svg" alt="Experience timeline" width="100%"/></div>
+<div align="center"><img src="assets/timeline-v4.svg" alt="Experience timeline" width="100%"/></div>
 
 <details>
 <summary><b>JSK Logics</b> · Mobile App Developer · <i>Oct 2026 – Present</i></summary>
@@ -45,11 +45,27 @@ I'm also expanding into web development with **Next.js and React**.
 </details>
 
 <details>
-<summary><b>[Previous Company]</b> · [Previous Role] · <i>[Dates]</i></summary>
+<summary><b>EncoderBytes Pvt Ltd</b> · Mobile Application Developer · <i>Aug 2026 – Sep 2026</i></summary>
 
 <br/>
 
-- [Add real responsibilities, or delete this block]
+- Developed cross-platform mobile applications using Flutter and Dart.
+- Contributed to the MUX Laundry Management Application (Flutter frontend, Supabase backend).
+- Worked with Supabase Auth, PostgreSQL, RLS and Realtime for secure, real-time features.
+- Built responsive interfaces, used Provider for state management, and integrated Google Maps for location-based features.
+- Performed testing, debugging and performance improvements for a smooth, reliable app.
+
+</details>
+
+<details>
+<summary><b>XovaCraft</b> · Mobile Application Developer (Part-time) · <i>Mar 2025 – Apr 2026</i></summary>
+
+<br/>
+
+- Developed and maintained Flutter & Dart apps with responsive, efficient UX on Android and iOS.
+- Integrated Firebase services: Authentication, Realtime Database and Analytics.
+- Used Provider for state management and integrated APIs for dynamic, real-time data.
+- Collaborated with cross-functional teams to gather requirements and deliver client-focused solutions.
 
 </details>
 
