@@ -31,7 +31,7 @@ I'm also expanding into web development with **Next.js and React**.
 
 ## Experience
 
-<div align="center"><img src="assets/timeline-v2.svg" alt="Experience timeline" width="100%"/></div>
+<div align="center"><img src="assets/timeline-v3.svg" alt="Experience timeline" width="100%"/></div>
 
 <details>
 <summary><b>JSK Logics</b> · Mobile App Developer · <i>Oct 2026 – Present</i></summary>
