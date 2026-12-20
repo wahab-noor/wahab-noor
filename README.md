@@ -157,7 +157,7 @@ A Flutter-based e-commerce mobile application designed to provide a seamless onl
 **Student Management System App**<br/>
 <sub>Student records management</sub><br/><br/>
 A student management system for organizing and managing student records through a simple and clear interface.<br/><br/>
-`JavaScript`<br/><br/>
+`Flutter` `Dart` `Provider` `REST API` `SharedPreferences` `Responsive UI` `GitHub`<br/><br/>
 [View on GitHub](https://github.com/wahab-noor/student_management_system)
 
 </td>
