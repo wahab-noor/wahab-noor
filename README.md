@@ -107,8 +107,8 @@ I'm also expanding into web development with **Next.js and React**.
 
 **Weather App**<br/>
 <sub>Real-time weather</sub><br/><br/>
-Flutter weather app using the OpenWeather API.<br/><br/>
-`Flutter` `Dart` `REST API`<br/><br/>
+Weather App is a mobile application that provides real-time weather information for cities worldwide. Built using the Open-weather API, it allows users to search for any city and instantly view current weather conditions, including temperature, humidity, and forecast details, through a clean and intuitive interface.<br/><br/>
+`Flutter` `Dart` `REST API` `Firebase Authentication` `Responsive UI/UX Development` `State Management`<br/><br/>
 [View on GitHub](https://github.com/wahab-noor/Weather-App)
 
 </td>
