@@ -89,6 +89,41 @@ I'm also expanding into web development with **Next.js and React**.
 
 </div>
 
+<table>
+<tr>
+<td width="26%"><b>Architecture &amp; State</b></td>
+<td><code>Clean Architecture</code> <code>MVVM</code> <code>Provider</code> <code>Riverpod</code></td>
+</tr>
+<tr>
+<td width="26%"><b>Firebase</b></td>
+<td><code>Auth</code> <code>Firestore</code> <code>Realtime DB</code> <code>Analytics</code> <code>Admin SDK</code></td>
+</tr>
+<tr>
+<td width="26%"><b>Supabase</b></td>
+<td><code>Auth</code> <code>PostgreSQL</code> <code>RLS</code> <code>Realtime</code></td>
+</tr>
+<tr>
+<td width="26%"><b>AI &amp; APIs</b></td>
+<td><code>Google Gemini</code> <code>OpenAI API</code> <code>REST APIs</code></td>
+</tr>
+<tr>
+<td width="26%"><b>Core Features</b></td>
+<td><code>Google Maps</code> <code>Biometric Auth</code> <code>Real-time data</code> <code>Wishlist &amp; Cart</code> <code>Responsive UI</code></td>
+</tr>
+<tr>
+<td width="26%"><b>Web</b></td>
+<td><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>SSR</code> <code>Multi-Tenant Architecture</code></td>
+</tr>
+<tr>
+<td width="26%"><b>Tools</b></td>
+<td><code>Git</code> <code>GitHub</code> <code>Postman</code> <code>Figma</code> <code>VS Code</code> <code>Android Studio</code></td>
+</tr>
+<tr>
+<td width="26%"><b>Ways of working</b></td>
+<td><code>Requirement gathering</code> <code>Cross-functional teamwork</code> <code>Testing &amp; debugging</code></td>
+</tr>
+</table>
+
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
 ## Featured Projects
@@ -157,36 +192,47 @@ A Flutter-based e-commerce mobile application designed to provide a seamless onl
 **Student Management System App**<br/>
 <sub>Student records management</sub><br/><br/>
 A student management system for organizing and managing student records through a simple and clear interface.<br/><br/>
-`Flutter` `Dart` `Provider` `REST API` `SharedPreferences` `Responsive UI` `GitHub`<br/><br/>
+`JavaScript`<br/><br/>
 [View on GitHub](https://github.com/wahab-noor/student_management_system)
 
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+
+**Chat App**<br/>
+<sub>Real-time messaging app</sub><br/><br/>
+A real-time chat application that lets users sign in and exchange messages instantly through a clean and responsive interface.<br/><br/>
+`Flutter` `Dart` `Firebase` `Provider`<br/><br/>
+[View on GitHub](https://github.com/wahab-noor)
+
+</td>
 </tr>
 </table>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
-## Engineering Philosophy
+## How I Work
 
 <table>
 <tr>
-<td width="33%">
+<td width="33%" valign="top">
 
-**01. Architecture**<br/>
-Clean, modular code with maintainable patterns.
-
-</td>
-<td width="33%">
-
-**02. Experience**<br/>
-Smooth, responsive interfaces with reliable performance.
+<sub>01</sub><br/><br/>
+**Architecture first**<br/><br/>
+Clean, modular code with predictable state. I use Provider and Riverpod to keep Flutter apps organized and easy to maintain.
 
 </td>
-<td width="33%">
+<td width="33%" valign="top">
 
-**03. Delivery**<br/>
-Ownership from requirements to a working release.
+<sub>02</sub><br/><br/>
+**Real-world features**<br/><br/>
+Authentication, real-time data, Google Maps, REST APIs and AI integrations, built to hold up on real devices and real networks.
+
+</td>
+<td width="33%" valign="top">
+
+<sub>03</sub><br/><br/>
+**Shipped, not just built**<br/><br/>
+Requirements first, then testing, debugging and performance work so every app is ready for release.
 
 </td>
 </tr>
@@ -204,3 +250,33 @@ Ownership from requirements to a working release.
 
 | Certification | Issuer | Year |
 |---------------|--------|------|
+| Mobile Application Development | XovaCraft Technologies Pvt Ltd | Aug 2025 - Feb 2026 |
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=wahab-noor&theme=dark&background=0F0A1E&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=E2E8F0&dates=94A3B8&stroke=3B2A5E&border=3B2A5E" alt="GitHub streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=wahab-noor&bg_color=0f0a1e&color=a78bfa&line=f472b6&point=ffffff&area=true&area_color=a78bfa&hide_border=true" alt="Contribution graph" width="100%"/>
+
+<br/><br/>
+
+<img src="assets/footer.svg" alt="Let's build something people love to use" width="100%"/>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/abdul-wahab-noor-5b0567313/">LinkedIn</a> ·
+<a href="https://my-portfolio-git-main-wahab-noor1.vercel.app">Portfolio</a> ·
+<a href="mailto:typistwahab1@gmail.com">Email</a> ·
+<a href="https://github.com/wahab-noor">GitHub</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=wahab-noor&label=PROFILE%20VIEWS&color=0f0a1e&style=flat-square" alt="Profile views"/>
+
+</div>
