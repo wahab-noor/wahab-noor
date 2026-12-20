@@ -251,6 +251,7 @@ Requirements first, then testing, debugging and performance work so every app is
 | Certification | Issuer | Year |
 |---------------|--------|------|
 | Mobile Application Development | XovaCraft Technologies Pvt Ltd | Aug 2025 - Feb 2026 |
+| Mobile Application Development | Encoder Bytes Pvt Ltd | Aug 2025 - Sep 2026 |
 
 <div align="center"><img src="assets/divider-v2.svg" width="100%" alt=""/></div>
 
