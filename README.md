@@ -112,6 +112,14 @@ Weather App is a mobile application that provides real-time weather information 
 [View on GitHub](https://github.com/wahab-noor/Weather-App)
 
 </td>
+<td width="50%">
+
+**Student Management System**<br/>
+<sub>Spare parts management platform</sub><br/><br/>
+**Student Management System** is a Flutter based mobile application.<br/><br/>
+`Next.js 16` `Firebase` `React 19` `TypeScript` `Firebase Authentication` `Firestore` `Firebase Admin SDK` `Tailwind CSS` `REST APIs` `Server-Side Rendering (SSR)` ` Multi-Tenant Architecture` ` AI Integration (Google Gemini)` `Performance Optimization` `Responsive UI/UX Development` 
+
+</td>
 </tr>
 <tr>
 <td width="50%">
