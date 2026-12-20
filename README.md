@@ -13,7 +13,7 @@
 
 <img src="assets/stats-v3.svg" alt="Quick facts" width="100%"/>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider-v2.svg" width="100%" alt=""/>
 
 </div>
 
@@ -27,7 +27,7 @@ I'm also expanding into web development with **Next.js and React**.
 
 > Open to Flutter and Web roles: remote, hybrid or on-site.
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="assets/divider-v2.svg" width="100%" alt=""/></div>
 
 ## Experience
 
@@ -69,7 +69,7 @@ I'm also expanding into web development with **Next.js and React**.
 
 </details>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="assets/divider-v2.svg" width="100%" alt=""/></div>
 
 ## Technology Stack
 
@@ -124,7 +124,7 @@ I'm also expanding into web development with **Next.js and React**.
 </tr>
 </table>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="assets/divider-v2.svg" width="100%" alt=""/></div>
 
 ## Featured Projects
 
@@ -208,7 +208,7 @@ A real-time chat application that lets users sign in and exchange messages insta
 </tr>
 </table>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="assets/divider-v2.svg" width="100%" alt=""/></div>
 
 ## How I Work
 
@@ -238,7 +238,7 @@ Requirements first, then testing, debugging and performance work so every app is
 </tr>
 </table>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="assets/divider-v2.svg" width="100%" alt=""/></div>
 
 ## Education
 
@@ -252,7 +252,7 @@ Requirements first, then testing, debugging and performance work so every app is
 |---------------|--------|------|
 | Mobile Application Development | XovaCraft Technologies Pvt Ltd | Aug 2025 - Feb 2026 |
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="assets/divider-v2.svg" width="100%" alt=""/></div>
 
 ## GitHub Activity
 
