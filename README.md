@@ -200,8 +200,12 @@ A student management system for organizing and managing student records through 
 
 **Chat App**<br/>
 <sub>Real-time messaging app</sub><br/><br/>
-A real-time chat application that lets users sign in and exchange messages instantly through a clean and responsive interface.<br/><br/>
-`Flutter` `Dart` `Firebase` `Provider`<br/><br/>
+• Real-Time Messaging: Instant 1-on-1 chat powered by Cloud Firestore streams 
+• Interactive Chat Controls: Emoji reactions, message editing, deleting, and read receipts 
+• Live Presence & Profiles: Real-time online status indicators & custom profile picture uploads 
+• Adaptive UI: Smooth animations with persistent Light & Dark mode support 
+• Secure Auth: Seamless login & signup flow via Firebase Authentication.<br/><br/>
+`Flutter` `Dart` `Firebase` `Cloud Firestore` `Firebase Storage` `MVVM Arcitecture` `Smoth UI/UX Design` `Animations` `Light & Dark Theme` `Provider`<br/><br/>
 [View on GitHub](https://github.com/wahab-noor)
 
 </td>
