@@ -168,13 +168,13 @@ Ownership from requirements to a working release.
 
 | Degree | Institute | Year |
 |--------|-----------|------|
-| **Software Engineering** | Kohat University of Science 7 Technology, Kohat | 2022 – 2026 |
+| **Software Engineering** | Kohat University of Science & Technology, Kohat | 2022 – 2026 |
 
 ## Certifications
 
 | Certification | Issuer | Year |
 |---------------|--------|------|
-| Mobile Application Development | XovaCraft Technologies Pvt Ltd | [Aug 2025 - Feb 2026] |
+| Mobile Application Development | XovaCraft Technologies Pvt Ltd | Aug 2025 - Feb 2026 |
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
