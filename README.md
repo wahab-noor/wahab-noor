@@ -99,7 +99,7 @@ I'm also expanding into web development with **Next.js and React**.
 
 **Spare Parts Pro**<br/>
 <sub>Spare parts management platform</sub><br/><br/>
-[Add a short description of what it does and your role.]<br/><br/>
+**SpareParts Pro** is a modern, all-in-one automotive spare parts management system designed to simplify daily shop operations. It brings inventory, purchases, suppliers, customers, POS, expenses, reports, and AI-powered assistance together in one powerful platform — helping businesses manage smarter, work faster, and stay in control.<br/><br/>
 `Flutter` `Firebase`
 
 </td>
