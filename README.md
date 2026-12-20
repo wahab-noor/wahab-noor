@@ -100,7 +100,7 @@ I'm also expanding into web development with **Next.js and React**.
 **Spare Parts Pro**<br/>
 <sub>Spare parts management platform</sub><br/><br/>
 **SpareParts Pro** is a modern, all-in-one automotive spare parts management system designed to simplify daily shop operations. It brings inventory, purchases, suppliers, customers, POS, expenses, reports, and AI-powered assistance together in one powerful platform — helping businesses manage smarter, work faster, and stay in control.<br/><br/>
-`Flutter` `Firebase`
+`Next.js 16` `Firebase` `React 19` `TypeScript` `Firebase Authentication` `Firestore` `Firebase Admin SDK` `Tailwind CSS` `REST APIs` `Server-Side Rendering (SSR)` ` Multi-Tenant Architecture` ` AI Integration (Google Gemini)` `Performance Optimization` `Responsive UI/UX Development` 
 
 </td>
 <td width="50%">
