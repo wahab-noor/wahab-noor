@@ -200,12 +200,8 @@ A student management system for organizing and managing student records through 
 
 **Chat App**<br/>
 <sub>Real-time messaging app</sub><br/><br/>
-• Real-Time Messaging: Instant 1-on-1 chat powered by Cloud Firestore streams 
-• Interactive Chat Controls: Emoji reactions, message editing, deleting, and read receipts 
-• Live Presence & Profiles: Real-time online status indicators & custom profile picture uploads 
-• Adaptive UI: Smooth animations with persistent Light & Dark mode support 
-• Secure Auth: Seamless login & signup flow via Firebase Authentication.<br/><br/>
-`Flutter` `Dart` `Firebase` `Cloud Firestore` `Firebase Storage` `MVVM Arcitecture` `Smoth UI/UX Design` `Animations` `Light & Dark Theme` `Provider`<br/><br/>
+A real-time chat application that lets users sign in and exchange messages instantly through a clean and responsive interface.<br/><br/>
+`Flutter` `Dart` `Firebase` `Provider`<br/><br/>
 [View on GitHub](https://github.com/wahab-noor)
 
 </td>
@@ -266,7 +262,11 @@ Requirements first, then testing, debugging and performance work so every app is
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=wahab-noor&bg_color=0f0a1e&color=a78bfa&line=f472b6&point=ffffff&area=true&area_color=a78bfa&hide_border=true" alt="Contribution graph" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wahab-noor/wahab-noor/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wahab-noor/wahab-noor/output/github-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/wahab-noor/wahab-noor/output/github-snake.svg" width="100%" />
+</picture>
 
 <br/><br/>
 
