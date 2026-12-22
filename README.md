@@ -34,7 +34,7 @@ I'm also expanding into web development with **Next.js and React**.
 <div align="center"><img src="assets/timeline-v5.svg" alt="Experience timeline" width="100%"/></div>
 
 <details>
-<summary><b>JSK Logics</b> · Mobile App Developer · <i>Oct 2026 – Present</i></summary>
+<summary><b>JSK Logics</b> · Mobile App Developer (Onsite)· <i>Oct 2026 – Present</i></summary>
 
 <br/>
 
@@ -45,7 +45,7 @@ I'm also expanding into web development with **Next.js and React**.
 </details>
 
 <details>
-<summary><b>EncoderBytes Pvt Ltd</b> · Mobile Application Developer · <i>Aug 2026 – Sep 2026</i></summary>
+<summary><b>EncoderBytes Pvt Ltd</b> · Mobile Application Developer (Onsite)· <i>Aug 2026 – Sep 2026</i></summary>
 
 <br/>
 
