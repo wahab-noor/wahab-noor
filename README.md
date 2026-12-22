@@ -154,7 +154,7 @@ Weather App is a mobile application that provides real-time weather information 
 **Random Quote Generator**<br/>
 <sub>Minimalist quote app</sub><br/><br/>
 Generates a random quote with a clean UI/UX.<br/><br/>
-`Flutter` `Dart`<br/><br/>
+`Flutter` `Dart` `Provider` `Animations` `Firebase` `Shared Prefrence` `Theming`<br/><br/>
 [View on GitHub](https://github.com/wahab-noor/codealpha_task1)
 
 </td>
@@ -163,7 +163,7 @@ Generates a random quote with a clean UI/UX.<br/><br/>
 **FlashCard Quiz App**<br/>
 <sub>Self-made quizzes</sub><br/><br/>
 Users create their own flashcard quizzes in a minimalist interface.<br/><br/>
-`Flutter` `Dart`<br/><br/>
+`Flutter` `Dart` `Provider` `Animations` `Firebase` `Shared Prefrence` `Theming`<br/><br/>
 [View on GitHub](https://github.com/wahab-noor/codealpha_task2)
 
 </td>
