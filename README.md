@@ -34,7 +34,7 @@ I'm also expanding into web development with **Next.js and React**.
 <div align="center"><img src="assets/timeline-v5.svg" alt="Experience timeline" width="100%"/></div>
 
 <details>
-<summary><b>JSK Logics</b> · Mobile App Developer (Onsite)· <i>Oct 2026 – Present</i></summary>
+<summary><b>JSK Logics</b> · Mobile App Developer (Onsite) · <i>Oct 2026 – Present</i></summary>
 
 <br/>
 
@@ -45,7 +45,7 @@ I'm also expanding into web development with **Next.js and React**.
 </details>
 
 <details>
-<summary><b>EncoderBytes Pvt Ltd</b> · Mobile Application Developer (Onsite)· <i>Aug 2026 – Sep 2026</i></summary>
+<summary><b>EncoderBytes Pvt Ltd</b> · Mobile Application Developer (Onsite) · <i>Aug 2026 – Sep 2026</i></summary>
 
 <br/>
 
@@ -154,7 +154,7 @@ Weather App is a mobile application that provides real-time weather information 
 **Random Quote Generator**<br/>
 <sub>Minimalist quote app</sub><br/><br/>
 Generates a random quote with a clean UI/UX.<br/><br/>
-`Flutter` `Dart`<br/><br/>
+`Flutter` `Dart` `Provider` `Firebase` `Animations` `GitHub` `Shared Prefrence` `Themeing`<br/><br/>
 [View on GitHub](https://github.com/wahab-noor/codealpha_task1)
 
 </td>
@@ -163,7 +163,7 @@ Generates a random quote with a clean UI/UX.<br/><br/>
 **FlashCard Quiz App**<br/>
 <sub>Self-made quizzes</sub><br/><br/>
 Users create their own flashcard quizzes in a minimalist interface.<br/><br/>
-`Flutter` `Dart`<br/><br/>
+`Flutter` `Dart` `Provider` `Firebase` `Animations` `GitHub` `Shared Prefrence` `Themeing`<br/><br/>
 [View on GitHub](https://github.com/wahab-noor/codealpha_task2)
 
 </td>
