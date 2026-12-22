@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Abdul Wahab Noor - Mobile App Developer" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0a0615"/><stop offset="0.55" stop-color="#150f2e"/><stop offset="1" stop-color="#3b1766"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.8" cy="0.5" r="0.45">
+    <stop offset="0" stop-color="#a78bfa" stop-opacity="0.32"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="nm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9d5ff"/></linearGradient>
+  <linearGradient id="ul" gradientUnits="userSpaceOnUse" x1="52" y1="0" x2="172" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a78bfa" fill-opacity=".10"/></pattern>
+  <clipPath id="rc"><rect width="1000" height="300" rx="18"/></clipPath>
+</defs>
+<style>
+  text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+  .fl{animation:fl 4.5s ease-in-out infinite}
+  .fl2{animation:fl 5.5s ease-in-out infinite -1.5s}
+  .fl3{animation:fl 4s ease-in-out infinite -2.5s}
+  .fl4{animation:fl 6s ease-in-out infinite -3.5s}
+  @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+  .bar{transform-box:fill-box;transform-origin:50% 100%;animation:bar 2.8s ease-in-out infinite}
+  .b2{animation-delay:-.7s}.b3{animation-delay:-1.4s}.b4{animation-delay:-2.1s}
+  @keyframes bar{0%,100%{transform:scaleY(.4)}50%{transform:scaleY(1)}}
+  .in{opacity:0;animation:in .9s ease forwards}
+  .d1{animation-delay:.1s}.d2{animation-delay:.35s}.d4{animation-delay:.9s}
+  @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+  .ul{stroke-dasharray:130;stroke-dashoffset:130;animation:dr 1.1s .7s ease forwards}
+  @keyframes dr{to{stroke-dashoffset:0}}
+  .pulse{animation:pu 1.8s ease-in-out infinite}
+  @keyframes pu{0%,100%{opacity:1}50%{opacity:.25}}
+  /* rotating tagline: 4 lines, 2 seconds each, loops forever */
+  .tg{opacity:0;animation:tg 8s ease-in-out infinite}
+  .tg2{animation-delay:2s}.tg3{animation-delay:4s}.tg4{animation-delay:6s}
+  @keyframes tg{0%{opacity:0;transform:translateY(8px)}4%{opacity:1;transform:translateY(0)}21%{opacity:1;transform:translateY(0)}25%{opacity:0;transform:translateY(-8px)}100%{opacity:0;transform:translateY(-8px)}}
+  .dot1,.dot2,.dot3{animation:ty 1.2s ease-in-out infinite}
+  .dot2{animation-delay:.2s}.dot3{animation-delay:.4s}
+  @keyframes ty{0%,100%{opacity:.3}50%{opacity:1}}
+</style>
+<g clip-path="url(#rc)">
+  <rect width="1000" height="300" fill="url(#bg)"/>
+  <rect width="1000" height="300" fill="url(#glow)"/>
+  <rect width="1000" height="300" fill="url(#dots)"/>
+</g>
+<rect x="0.5" y="0.5" width="999" height="299" rx="18" fill="none" stroke="#3b2a5e"/>
+
+<!-- Left text -->
+<g class="in d1">
+  <circle cx="57" cy="62" r="9" fill="#a78bfa" fill-opacity=".15"/>
+  <circle class="pulse" cx="57" cy="62" r="4" fill="#a78bfa"/>
+  <text x="74" y="66" font-size="11" font-weight="700" letter-spacing="2.2" fill="#a78bfa">MOBILE APP &amp; WEB DEVELOPER</text>
+</g>
+<text class="in d2" x="50" y="138" font-size="56" font-weight="800" fill="url(#nm)">Abdul Wahab Noor</text>
+<path class="ul" d="M52 154H172" stroke="url(#ul)" stroke-width="3" stroke-linecap="round"/>
+
+<!-- rotating tagline (one line at a time, 2s each) -->
+<g font-size="18" fill="#cbd5e1">
+  <text class="tg tg1" x="50" y="196">Flutter apps for Android &amp; iOS, built to last.</text>
+  <text class="tg tg2" x="50" y="196" font-size="16">Clean Architecture · MVVM · Provider · Riverpod · Firebase · Supabase</text>
+  <text class="tg tg3" x="50" y="196">Flutter apps for Android &amp; iOS</text>
+  <text class="tg tg4" x="50" y="196">AI features with OpenAI &amp; Gemini</text>
+</g>
+
+<!-- pills -->
+<g class="in d4" font-size="11.5" font-weight="600" fill="#e2e8f0">
+  <rect x="50" y="222" width="170" height="30" rx="15" fill="#1a1233" stroke="#443070"/>
+  <path transform="translate(66,229) scale(.8)" fill="#a78bfa" d="M8 1a5 5 0 0 0-5 5c0 3.5 5 9 5 9s5-5.5 5-9a5 5 0 0 0-5-5zm0 7a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/>
+  <text x="86" y="241">Rawalpindi, Pakistan</text>
+
+  <rect x="230" y="222" width="136" height="30" rx="15" fill="#1a1233" stroke="#443070"/>
+  <text x="248" y="241"><tspan fill="#a78bfa" font-weight="800">2+</tspan> years Flutter</text>
+
+  <rect x="376" y="222" width="134" height="30" rx="15" fill="#1a1233" stroke="#443070"/>
+  <text x="394" y="241"><tspan fill="#f472b6" font-weight="800">8+</tspan> apps shipped</text>
+</g>
+
+<!-- Phone -->
+<g class="in d4">
+  <rect x="745" y="26" width="130" height="248" rx="24" fill="#0d0919" stroke="#4a3a78" stroke-width="2"/>
+  <rect x="808" y="36" width="24" height="5" rx="2.5" fill="#1f1a33"/>
+  <circle cx="767" cy="64" r="6" fill="#a78bfa"/>
+  <rect x="780" y="59" width="50" height="4" rx="2" fill="#e2e8f0" fill-opacity=".7"/><rect x="780" y="66" width="32" height="3" rx="1.5" fill="#475569"/>
+  <rect x="762" y="84" width="96" height="84" rx="8" fill="#1a1234" stroke="#3b2a5e"/>
+  <rect x="770" y="92" width="34" height="3" rx="1.5" fill="#64748b"/>
+  <rect class="bar" x="772" y="132" width="14" height="30" rx="3" fill="#a78bfa"/>
+  <rect class="bar b2" x="792" y="116" width="14" height="46" rx="3" fill="#8b5cf6"/>
+  <rect class="bar b3" x="812" y="126" width="14" height="36" rx="3" fill="#f472b6"/>
+  <rect class="bar b4" x="832" y="106" width="14" height="56" rx="3" fill="#a78bfa"/>
+  <rect x="762" y="178" width="58" height="12" rx="6" fill="#241a40"/>
+  <rect x="800" y="198" width="58" height="20" rx="10" fill="#a78bfa"/>
+  <rect x="813" y="206" width="32" height="4" rx="2" fill="#3b0764"/>
+  <rect x="762" y="228" width="36" height="14" rx="7" fill="#241a40"/>
+  <circle class="dot1" cx="772" cy="235" r="2" fill="#94a3b8"/><circle class="dot2" cx="780" cy="235" r="2" fill="#94a3b8"/><circle class="dot3" cx="788" cy="235" r="2" fill="#94a3b8"/>
+  <circle cx="796" cy="259" r="2.5" fill="#a78bfa"/><circle cx="810" cy="259" r="2.5" fill="#475569"/><circle cx="824" cy="259" r="2.5" fill="#475569"/>
+</g>
+
+<!-- Floating chips -->
+<g transform="translate(640,58)"><g class="fl">
+  <rect width="82" height="28" rx="14" fill="#160f2c" stroke="#a78bfa" stroke-opacity=".6"/><circle cx="16" cy="14" r="4" fill="#a78bfa"/>
+  <text x="28" y="18.5" font-size="12" font-weight="700" fill="#e2e8f0">Flutter</text></g></g>
+<g transform="translate(893,86)"><g class="fl2">
+  <rect width="90" height="28" rx="14" fill="#160f2c" stroke="#f472b6" stroke-opacity=".6"/>
+  <text x="45" y="18.5" font-size="12" font-weight="700" fill="#e2e8f0" text-anchor="middle">Riverpod</text></g></g>
+<g transform="translate(606,196)"><g class="fl3">
+  <rect width="126" height="28" rx="14" fill="#160f2c" stroke="#f472b6" stroke-opacity=".6"/><circle cx="16" cy="14" r="4" fill="#f472b6"/>
+  <text x="28" y="18.5" font-size="12" font-weight="700" fill="#e2e8f0">OpenAI · Gemini</text></g></g>
+<g transform="translate(893,200)"><g class="fl4">
+  <rect width="90" height="28" rx="14" fill="#160f2c" stroke="#a78bfa" stroke-opacity=".6"/>
+  <text x="45" y="18.5" font-size="12" font-weight="700" fill="#e2e8f0" text-anchor="middle">Firebase</text></g></g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphYWNhNGQ2MS1kYzJhLTQzNjAtYWIwOC05N2IwNTVkYTMwYmQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLZjsn7vYrtj/KS1lwZMwioAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5ODcyMWI2Mi04M2RlLTQyNjgtYTVmMy00OWM1OWNlYmNmNzBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoRiQtYGIju7RoLdi9DEyo6wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggpiqUxOuzS787RzxoiwCJhqZkcGSHHI6itjMh1tJ/PeqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDp2PqcbcMYeqkqBX3KccvYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOe8dR+tLdR5q97/cMTTPve1QjFshhqU31Y0V069ONN3ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR1UZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmFhY2E0ZDYxLWRjMmEtNDM2MC1hYjA4LTk3YjA1NWRhMzBiZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjEzMTdjY2MxLTZkYWYtNDdhZi05MzYzLTUyN2MzZGUyOWVmZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCmKpTE67NLvztHPGiLAImGpmRwZIccjqK2MyHW0n896qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggPeew6Vn24qaXp0nAS/qgKIdCpm07ytrAjELRUY10x0yiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggO+911kTxvX6OYs/XSO+igqa8ycoB3UqQMaXCh2flosZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNJBaHR07QOlzDy+/NAVFxw2OSgM9kSN5UfgFRUo0BJ1NPMeqWMTWtLIrmJOwyxY7CdD7KDN0VvVg5LXWgKlIhY=</c2pa:manifest></metadata></svg>
