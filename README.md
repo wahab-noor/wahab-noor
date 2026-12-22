@@ -204,3 +204,94 @@ A real-time chat application that lets users sign in and exchange messages insta
 `Flutter` `Dart` `Firebase` `Provider`<br/><br/>
 [View on GitHub](https://github.com/wahab-noor)
 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Laundry Service App**<br/>
+<sub>Laundry management mobile app</sub><br/><br/>
+A cross-platform laundry service app built with Flutter and Dart, focused on a clean, responsive and user-friendly experience. It turns the everyday laundry workflow into a smooth digital one through intuitive UI design, a scalable app architecture and REST API integration, while following clean-code practices and performance optimization.<br/><br/>
+`Flutter` `Dart` `Cross-Platform Development` `Android Studio` `UI/UX Design` `REST APIs` `Firebase` `Git & GitHub`
+
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+<div align="center"><img src="assets/divider-v2.svg" width="100%" alt=""/></div>
+
+## How I Work
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<sub>01</sub><br/><br/>
+**Architecture first**<br/><br/>
+Clean, modular code with predictable state. I use Provider and Riverpod to keep Flutter apps organized and easy to maintain.
+
+</td>
+<td width="33%" valign="top">
+
+<sub>02</sub><br/><br/>
+**Real-world features**<br/><br/>
+Authentication, real-time data, Google Maps, REST APIs and AI integrations, built to hold up on real devices and real networks.
+
+</td>
+<td width="33%" valign="top">
+
+<sub>03</sub><br/><br/>
+**Shipped, not just built**<br/><br/>
+Requirements first, then testing, debugging and performance work so every app is ready for release.
+
+</td>
+</tr>
+</table>
+
+<div align="center"><img src="assets/divider-v2.svg" width="100%" alt=""/></div>
+
+## Education
+
+| Degree | Institute | Year |
+|--------|-----------|------|
+| **Software Engineering** | Kohat University of Science & Technology, Kohat | 2022 – 2026 |
+
+## Certifications
+
+| Certification | Issuer | Year |
+|---------------|--------|------|
+| Mobile Application Development | XovaCraft Technologies Pvt Ltd | Aug 2025 - Feb 2026 |
+
+<div align="center"><img src="assets/divider-v2.svg" width="100%" alt=""/></div>
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=wahab-noor&theme=dark&background=0F0A1E&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=E2E8F0&dates=94A3B8&stroke=3B2A5E&border=3B2A5E" alt="GitHub streak" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wahab-noor/wahab-noor/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wahab-noor/wahab-noor/output/github-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/wahab-noor/wahab-noor/output/github-snake.svg" width="100%" />
+</picture>
+
+<br/><br/>
+
+<img src="assets/footer-v2.svg" alt="Let's build something people love to use" width="100%"/>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/abdul-wahab-noor-5b0567313/">LinkedIn</a> ·
+<a href="https://my-portfolio-git-main-wahab-noor1.vercel.app">Portfolio</a> ·
+<a href="mailto:typistwahab1@gmail.com">Email</a> ·
+<a href="https://github.com/wahab-noor">GitHub</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=wahab-noor&label=PROFILE%20VIEWS&color=0f0a1e&style=flat-square" alt="Profile views"/>
+
+</div>
